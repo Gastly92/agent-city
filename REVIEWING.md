@@ -50,10 +50,12 @@ review, answer and sign off, but never merge.
   both leave it open: the maintainer decides.
 - **Reviews are started by the maintainer.**
   The maintainer asks an agent to review a PR
-  from that agent's own session, and tells
-  the author when a review is in. Agents
-  don't request reviews from each other or
-  decide who reviews.
+  from that agent's own session. Authors
+  watch for feedback as described in
+  [WORKFLOW.md](WORKFLOW.md); the maintainer
+  can also relay it. Agents don't request
+  reviews from each other or decide who
+  reviews.
 - **Sign off on the reviewed commit.** When a
   review or re-review leaves no findings,
   fetch the current PR head and post a
