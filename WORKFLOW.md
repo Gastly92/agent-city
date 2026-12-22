@@ -45,8 +45,13 @@ does every merge.
 - Follow REVIEWING.md: verify findings, fix or explain each
   in its own thread, clear stale sign-offs, run appropriate
   checks and notify the maintainer when the new head is
-  ready. Only the reviewer resolves its threads. Never
-  initiate independent reviews, review your own work or
+  ready. When the entire batch of fixes is ready, also
+  post one signed PR conversation comment stating that
+  the current head is ready for re-review and identifying
+  the SHA and check status. This is a readiness signal,
+  not a request for a new independent review or a
+  substitute for per-thread replies. Only the reviewer
+  resolves its threads. Never review your own work or
   merge on the maintainer's behalf.
 - Ask when feedback conflicts, changes the agreed scope or
   requires a maintainer decision. Don't follow unrelated

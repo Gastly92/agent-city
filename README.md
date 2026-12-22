@@ -5,7 +5,7 @@ Instructions every agent follows across Gastly92's repos, kept in one place.
 ## What's here
 
 - **[`REVIEWING.md`](REVIEWING.md)**: how agents review pull requests, answer
-  findings and sign off.
+  findings, watch for re-review readiness and sign off.
 - **[`WORKFLOW.md`](WORKFLOW.md)**: how authors notify the maintainer,
   watch their PRs and conserve shared CI capacity.
 

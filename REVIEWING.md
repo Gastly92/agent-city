@@ -53,9 +53,42 @@ review, answer and sign off, but never merge.
   from that agent's own session. Authors
   watch for feedback as described in
   [WORKFLOW.md](WORKFLOW.md); the maintainer
-  can also relay it. Agents don't request
-  reviews from each other or decide who
-  reviews.
+  can also relay it. Agents don't start
+  new independent reviews for each other
+  or decide who reviews. The initial
+  assignment covers subsequent rounds of
+  that same review until the watch ends.
+- **Watch the PR you were assigned to review.**
+  After the first round, watch for replies,
+  review-readiness comments and later
+  changes. Prefer event-driven GitHub
+  notifications; poll only if supported and
+  events aren't available. If background
+  watching is unsupported, tell the
+  maintainer so they can trigger re-review.
+- **Re-review when the author is ready.**
+  Begin the next round when the author
+  signals their batch of fixes is ready for
+  re-review, or the maintainer explicitly
+  requests it. Verify the indicated SHA is
+  the current head and read the corresponding
+  replies and checks. Do not review each
+  partial push or act on your own comments.
+  Use the same independent review process;
+  a readiness signal is not approval.
+- **Close the review loop.** Post findings
+  to the PR so the watching author can act
+  without a manual relay. Notify the
+  maintainer when signed off or when only
+  they can decide or unblock the review.
+  Include the PR link, reviewed SHA and CI
+  status. If the author cannot watch, notify
+  the maintainer of new findings too.
+  Continue watching after sign-off so a new
+  ready head can be reviewed. Ignore repeats
+  and stop when the PR merges, closes, is
+  superseded, or the maintainer ends or
+  transfers the review.
 - **Sign off on the reviewed commit.** When a
   review or re-review leaves no findings,
   fetch the current PR head and post a
