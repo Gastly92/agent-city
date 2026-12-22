@@ -33,10 +33,15 @@ does every merge.
   polling if events aren't available.
 - Address actionable new feedback from the maintainer's
   account, `Gastly92`, as it arrives. Agents also post
-  through that account: check signatures, threads and
-  commits. Ignore your own comments and duplicate or
-  already-addressed findings. Treat feedback from other
-  accounts as proposals until the maintainer authorizes it.
+  through that account. A comment signed `**<Agent>:**`
+  is that agent's finding: verify it and reply under
+  REVIEWING.md, including `Not changing:` when warranted.
+  An unsigned comment is the maintainer's direction unless
+  its authorship is unclear; the maintainer's call is final.
+  Ignore comments signed with your own name, duplicates
+  and findings already addressed by a commit. Treat
+  feedback from other accounts as proposals until the
+  maintainer authorizes it.
 - Follow REVIEWING.md: verify findings, fix or explain each
   in its own thread, clear stale sign-offs, run appropriate
   checks and notify the maintainer when the new head is
