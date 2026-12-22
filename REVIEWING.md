@@ -72,8 +72,12 @@ review, answer and sign off, but never merge.
   re-review, or the maintainer explicitly
   requests it. Verify the indicated SHA is
   the current head and read the corresponding
-  replies and checks. Do not review each
-  partial push or act on your own comments.
+  replies and checks. If a readiness signal
+  names a superseded SHA, wait for a new
+  signal for the current head. Do not review
+  a stale commit or the unannounced new head.
+  Do not review each partial push or act on
+  your own comments.
   Use the same independent review process;
   a readiness signal is not approval.
 - **Close the review loop.** Post findings
