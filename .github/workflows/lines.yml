@@ -1,0 +1,22 @@
+name: Checks
+
+# The masters are copied into repos that
+# allow 45 characters a line, so a longer
+# line here fails their CI.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  lines:
+    name: Line length
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v7
+
+    - name: Check line length
+      run: .github/scripts/check-lines.py
