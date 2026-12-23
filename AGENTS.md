@@ -20,7 +20,12 @@ for how other repos use them.
   every repo that copies it. When one
   merges, copy the file unchanged into each
   repo that uses it, one pull request per
-  repo.
+  repo. Roll out PREFERENCES.md together
+  with its AGENTS.md import and the
+  WORKFLOW.md and REVIEWING.md copies
+  that reference it, in the same PR.
+  Never leave a reference to a missing
+  master copy.
 - Lines max 45 chars, so the copies pass
   the line check in the repos that have
   one. CI's `Line length` job runs

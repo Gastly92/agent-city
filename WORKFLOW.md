@@ -178,7 +178,15 @@ and does every merge.
   retries or scheduling, notify the
   maintainer of the actionable blocker.
   Do not report ordinary capacity delays
-  on every check.
+  on every check. After 24 consecutive
+  allocation-only cancellations on the
+  current head, notify the maintainer
+  once with the PR, SHA and attempt count.
+  Keep retrying hourly, without further
+  capacity alerts on that head, unless
+  the maintainer stops it. Still notify
+  when there is a new actionable blocker
+  or CI becomes ready for review.
 - Never skip required tests, bypass gates,
   relax coverage or suppress legitimate
   failures to save runner time. Respect the

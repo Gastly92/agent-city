@@ -47,6 +47,13 @@ points to `AGENTS.md`.
    request reviewed like any other.
 2. Copy it, unchanged, into each repo that
    uses it, one pull request per repo.
+   When introducing PREFERENCES.md, copy
+   all three master files and add the
+   `@PREFERENCES.md` import to AGENTS.md
+   together in that repo's PR. Keep the
+   existing repo-specific instructions.
+   Never merge a partial rollout that
+   refers to a missing file.
 
 Lines stay within 45 characters, the limit
 in the repos that check it. CI's
