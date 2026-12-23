@@ -48,27 +48,40 @@ review, answer and sign off, but never merge.
   instead. If the author answered `Not
   changing` and the reviewer still disagrees,
   both leave it open: the maintainer decides.
-- **Reviews are started by the maintainer.**
-  The maintainer asks an agent to review a PR
-  from that agent's own session. Authors
-  watch for feedback as described in
-  [WORKFLOW.md](WORKFLOW.md); the maintainer
-  can also relay it. Agents don't start
-  new independent reviews for each other
-  or decide who reviews. The initial
-  assignment covers subsequent rounds of
-  that same review until the watch ends.
+- **The maintainer assigns reviews.**
+  The maintainer asks an agent to review a
+  PR from that agent's own session, or
+  enables a standing assignment to Dot's
+  central review queue for a repository.
+  In an enabled repo, the author's signed
+  readiness comment (see WORKFLOW.md) is
+  the handoff to Dot, without the
+  maintainer relaying the PR number.
+  This applies only to open, non-draft
+  PRs from the maintainer's own account
+  and repository, authored by Claude,
+  Codex or Duet, not Dot itself.
+  Dependabot, forks and other reviewers
+  still require individual assignments.
+  The maintainer can override or transfer
+  an assignment. Agents don't choose new
+  reviewers for each other. An assignment
+  covers subsequent rounds until it ends.
 - **Watch the PR you were assigned to
   review.** After the first round, watch
   for replies, review-readiness comments
   and later changes. Prefer event-driven
   GitHub notifications plus a low-frequency
   backup scheduled check when supported, to
-  catch missed events or a broken watch. If
-  events aren't supported, use scheduled
-  checks alone. Re-fetch the current PR
-  state, head, threads and readiness
-  signals; deduplicate by head and comment,
+  catch missed events or a broken watch.
+  A central queue may share one event
+  watch and one backup across repositories
+  and PRs; don't duplicate those watches.
+  If events aren't supported, use
+  scheduled checks alone. Re-fetch the
+  current PR state, head, threads and
+  readiness signals; deduplicate by head
+  and comment,
   not event delivery. If background
   watching is unsupported, tell the
   maintainer so they can trigger re-review.
@@ -100,7 +113,9 @@ review, answer and sign off, but never merge.
   superseded, or the maintainer ends or
   transfers the review. Cancel both the
   event watch and backup scheduled checks
-  at that point.
+  at that point, or remove just that PR
+  from a shared queue; keep the shared
+  watches for other PRs.
 - **Sign off on the reviewed commit.** When a
   review or re-review leaves no findings,
   fetch the current PR head and post a
