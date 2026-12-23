@@ -95,10 +95,9 @@ and does every merge.
   the maintainer's Dot queue enabled, this
   is the initial review assignment or
   follow-up handoff to Dot. The queue
-  checks the current SHA and required
-  checks itself; if they aren't green
-  it waits for them rather than rerunning
-  CI. An explicit maintainer assignment
+  follows the eligibility, head and CI
+  rules in REVIEWING.md. An explicit
+  maintainer assignment
   to another reviewer takes precedence.
   For other PRs, the readiness comment
   doesn't assign a new reviewer. It never
