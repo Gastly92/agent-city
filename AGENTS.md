@@ -13,6 +13,9 @@ for how other repos use them.
   authoring pull requests here, as in
   every other repo:
   @WORKFLOW.md
+- Follow [PREFERENCES.md](PREFERENCES.md)
+  for local time and notifications:
+  @PREFERENCES.md
 - A change to a file here is a change to
   every repo that copies it. When one
   merges, copy the file unchanged into each
