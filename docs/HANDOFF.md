@@ -40,22 +40,23 @@ central queue; the maintainer merges.
 ### Phase 3: rollout
 
 Opened Dec 26 after both PRs above
-merged. One docs-only PR per repo, each
-copying every master unchanged (they
-match agent-city main at 8a4178b) and
-keeping the repo's own guidance. Tick a
-box when its PR merges.
+merged; six merged the same day. One
+docs-only PR per repo, each copying
+every master unchanged (they match
+agent-city main at 8a4178b) and keeping
+the repo's own guidance.
 
-- [ ] Gastly92/ios-template#87: the
+- [x] Gastly92/ios-template#87: the
   masters only.
-- [ ] Gastly92/one-hundo#155
-- [ ] Gastly92/novarena#148
-- [ ] Gastly92/less-money#54
-- [ ] Gastly92/hold-the-exif#34
-- [ ] Gastly92/program-flies#40
-- [ ] Gastly92/one-very-last-story#65
+- [x] Gastly92/one-hundo#155
+- [x] Gastly92/novarena#148
+- [x] Gastly92/less-money#54
+- [x] Gastly92/hold-the-exif#34
+- [x] Gastly92/program-flies#40
+- [ ] Gastly92/one-very-last-story#65:
+  signed off at 1eb9667, not merged.
 
-In each app's PR, besides the masters:
+Each app's PR, besides the masters:
 
 - Replace stale copies of the template's
   CI explanations in AGENTS.md with
@@ -81,13 +82,15 @@ already recorded in hold-the-exif#32.
 
 ### Next step
 
-Claude watches the seven PRs through
-review and merge. When all have merged,
-tick the boxes here in one docs PR and
-close this section. Left open after
+Claude watches one-very-last-story#65
+through merge, then ticks its box and
+closes this section. Still open after
 that, each in its own repo's docs, not
-here: hold-the-exif's check on a real
-iPhone (`docs/PRODUCT.md`, "Still to
-verify") and the failed screen jump
-(ios-template `docs/CI-IMPROVEMENTS.md`,
-"A failed screen jump").
+here:
+
+- hold-the-exif's check on a real iPhone
+  (`docs/PRODUCT.md`, "Still to verify").
+  Owner: the maintainer, on the phone.
+- The failed screen jump (ios-template
+  `docs/CI-IMPROVEMENTS.md`, "A failed
+  screen jump"): tracked, nothing built.
