@@ -20,10 +20,6 @@ Gastly92's repos, kept in one place.
   recording decisions, ideas, remaining
   work and session handoffs.
 
-[`docs/HANDOFF.md`](docs/HANDOFF.md) is
-this repo's own open work (rollouts in
-progress); it is not copied anywhere.
-
 ## How a repo uses it
 
 Each repo keeps an **identical copy** of the
