@@ -16,16 +16,19 @@ for how other repos use them.
 - Follow [PREFERENCES.md](PREFERENCES.md)
   for local time and notifications:
   @PREFERENCES.md
+- Follow [CONTINUITY.md](CONTINUITY.md)
+  for decisions and session handoffs:
+  @CONTINUITY.md
 - A change to a file here is a change to
   every repo that copies it. When one
   merges, copy the file unchanged into each
   repo that uses it, one pull request per
-  repo. Roll out PREFERENCES.md together
-  with its AGENTS.md import and the
-  WORKFLOW.md and REVIEWING.md copies
-  that reference it, in the same PR.
-  Never leave a reference to a missing
-  master copy.
+  repo. Roll out new master files with
+  their AGENTS.md imports and all master
+  copies that reference them, in the
+  same PR. Never leave a reference to
+  a missing master copy. Preserve the
+  repo-specific guidance.
 - Lines max 45 chars, so the copies pass
   the line check in the repos that have
   one. CI's `Line length` job runs
