@@ -15,7 +15,8 @@ central queue; the maintainer merges.
 
 ### Phase 1: ios-template
 
-- [ ] Gastly92/ios-template#86: in an
+- [x] Gastly92/ios-template#86, merged
+  Dec 26: in an
   app `.github/scripts` is an ignored
   link into `.ci`, so app-owned scripts
   live in tracked paths outside it;
@@ -30,25 +31,29 @@ central queue; the maintainer merges.
 
 ### Phase 2: agent-city
 
-- [ ] Gastly92/agent-city#9: WORKFLOW.md
+- [x] Gastly92/agent-city#9, merged
+  Dec 26: WORKFLOW.md
   and REVIEWING.md say how to report and
   verify legitimate CI reuse. The hourly
   allocation retry policy is unchanged.
 
 ### Phase 3: rollout
 
-Starts only after both PRs above merge.
-One docs-only PR per repo, each copying
-every master unchanged and keeping the
-repo's own guidance.
+Opened Dec 26 after both PRs above
+merged. One docs-only PR per repo, each
+copying every master unchanged (they
+match agent-city main at 8a4178b) and
+keeping the repo's own guidance. Tick a
+box when its PR merges.
 
-- [ ] ios-template: the masters.
-- [ ] one-hundo
-- [ ] novarena
-- [ ] less-money
-- [ ] hold-the-exif
-- [ ] program-flies
-- [ ] one-very-last-story
+- [ ] Gastly92/ios-template#87: the
+  masters only.
+- [ ] Gastly92/one-hundo#155
+- [ ] Gastly92/novarena#148
+- [ ] Gastly92/less-money#54
+- [ ] Gastly92/hold-the-exif#34
+- [ ] Gastly92/program-flies#40
+- [ ] Gastly92/one-very-last-story#65
 
 In each app's PR, besides the masters:
 
@@ -76,7 +81,13 @@ already recorded in hold-the-exif#32.
 
 ### Next step
 
-Whoever picks this up: read the two PRs'
-state, then the boxes above. Tick a box
-in the PR that follows the merge, and
-add each rollout PR's link as it opens.
+Claude watches the seven PRs through
+review and merge. When all have merged,
+tick the boxes here in one docs PR and
+close this section. Left open after
+that, each in its own repo's docs, not
+here: hold-the-exif's check on a real
+iPhone (`docs/PRODUCT.md`, "Still to
+verify") and the failed screen jump
+(ios-template `docs/CI-IMPROVEMENTS.md`,
+"A failed screen jump").
