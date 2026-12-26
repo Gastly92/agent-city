@@ -144,16 +144,12 @@ and does every merge.
   commit for the template itself), its
   relevant docs and release notes.
   For CI reuse, read `docs/CI-REUSE.md`
-  in that template revision. A docs-only
-  push can avoid macOS jobs when there
-  is eligible green evidence on the
-  same build inputs; the quick checks
-  and gates still run. Read Detect
-  changes to confirm reuse or why not.
-  A green check alone is not proof of
-  a tested build. Don't force a full
-  run just to test documentation, nor
-  assume a docs-only push always skips.
+  in that template revision when present.
+  Follow its actual CI policy. A green
+  check alone is not proof of a tested
+  build. Don't force a full run just to
+  test documentation, nor assume that
+  a docs-only push always skips macOS.
 - Keep template implementation details
   in ios-template, not in agent-city.
   Update the relevant template docs

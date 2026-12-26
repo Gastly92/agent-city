@@ -23,10 +23,10 @@ for how other repos use them.
   every repo that copies it. When one
   merges, copy the file unchanged into each
   repo that uses it, one pull request per
-  repo. Roll out new master files with
-  their AGENTS.md imports and all master
-  copies that reference them, in the
-  same PR. Never leave a reference to
+  repo. When introducing a new master
+  file, copy every master file and add
+  its AGENTS.md import in the same PR.
+  Never leave a reference to
   a missing master copy. Preserve the
   repo-specific guidance.
 - Lines max 45 chars, so the copies pass

@@ -53,10 +53,9 @@ points to `AGENTS.md`.
 2. Copy it, unchanged, into each repo that
    uses it, one pull request per repo.
    When introducing a new master file,
-   copy all four master files and add
-   its import to AGENTS.md together in
-   that repo's PR. Keep the existing
-   repo-specific instructions.
+   copy every master file and add its
+   AGENTS.md import in that repo's PR.
+   Keep existing repo-specific guidance.
    Never merge a partial rollout that
    refers to a missing file.
 
