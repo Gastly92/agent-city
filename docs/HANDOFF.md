@@ -39,8 +39,8 @@ central queue; the maintainer merges.
 
 ### Phase 3: rollout
 
-Opened Dec 26 after both PRs above
-merged; six merged the same day. One
+All seven merged Dec 26, after both PRs
+above. One
 docs-only PR per repo, each copying
 every master unchanged (they match
 agent-city main at 8a4178b) and keeping
@@ -53,8 +53,7 @@ the repo's own guidance.
 - [x] Gastly92/less-money#54
 - [x] Gastly92/hold-the-exif#34
 - [x] Gastly92/program-flies#40
-- [ ] Gastly92/one-very-last-story#65:
-  signed off at 1eb9667, not merged.
+- [x] Gastly92/one-very-last-story#65
 
 Each app's PR, besides the masters:
 
@@ -80,13 +79,13 @@ verification stays outstanding there.
 The Share-menu poster omission is
 already recorded in hold-the-exif#32.
 
-### Next step
+### Done
 
-Claude watches one-very-last-story#65
-through merge, then ticks its box and
-closes this section. Still open after
-that, each in its own repo's docs, not
-here:
+Closed Dec 26: every repo's main holds
+the same four masters, and nothing of
+this follow-up is left in agent-city.
+Still open, each in its own repo's
+docs, not here:
 
 - hold-the-exif's check on a real iPhone
   (`docs/PRODUCT.md`, "Still to verify").
