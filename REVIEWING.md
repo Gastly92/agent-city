@@ -112,21 +112,28 @@ review, answer and sign off, but never merge.
   When the head's checks reuse an
   earlier run, verify the reuse
   yourself, not from the author's
-  comment: the linked source run is the
-  same PR's, ran the suite and passed;
-  the current head's own run reports
-  that reuse; and the commits between
-  the two change nothing the repo's CI,
-  at the version it pins, counts as a
-  build input. Check generated
-  artifacts the same way (images or
-  other files CI committed): read what
-  was committed, and the run that made
-  it. Sound reuse is a legitimate skip,
-  not a finding: don't ask for a
-  redundant Mac run. Report the reviewed
-  SHA, the gates, the reused jobs and
-  the source run. How reuse is decided
+  comment. The source run is the same
+  PR's. The jobs the reuse stands in
+  for ran in it and passed: read those
+  jobs, not the run's overall result,
+  as a source run can rightly end
+  cancelled (by the push of images it
+  generated, say). The current head's
+  own run reports that reuse. And the
+  two heads match under the repo's CI
+  policy at the version it pins: the
+  evidence that CI compares is the
+  same, with any generated inputs it
+  recorded (images CI committed) the
+  very ones in the head. Read what was
+  committed and the run that made it.
+  A difference the policy doesn't cover
+  means the suite must run. Sound reuse
+  is a legitimate skip, not a finding:
+  don't ask for a redundant Mac run.
+  Report the reviewed SHA, the gates,
+  the reused jobs and the source run.
+  What counts as matching evidence
   belongs to the CI's own docs at that
   pin (for ios-template apps, its
   `docs/CI-REUSE.md`), not to this file.

@@ -95,19 +95,27 @@ and does every merge.
   saved), say so in the same comment:
   the current SHA, the gates that passed
   on it, each job skipped or reused,
-  and a link to the successful source
-  run that tested, with its SHA:
+  and a link to the source run whose
+  own jobs tested and passed, with its
+  SHA:
 
   ```
   **Claude:** abc1234 is ready for
   re-review. CI Gate and Snapshots pass.
   Build & Test skipped: reused from
-  <run link> on def5678, which passed.
+  <run link> on def5678, where it passed.
   ```
 
-  Read the reuse from the run itself
-  (its summary and jobs), not from a
-  green check. Reuse reported this way
+  Read the reuse from the runs
+  themselves (the summary, and the
+  source run's jobs), not from a green
+  check or the source run's overall
+  result: one whose suite passed can
+  end cancelled by the push of images
+  it generated, and still be the proof
+  its CI policy accepts. Name those
+  images' commit then. Reuse reported
+  this way
   is complete evidence; don't force a
   Mac run only to avoid explaining it.
   In a repository with
