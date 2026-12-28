@@ -50,8 +50,9 @@ if the old conversation is unavailable.
   if you ask the maintainer to choose,
   this process applies regardless of
   the size of the decision.
-- Begin any message that asks for input
-  with a short, prominent section titled
+- Begin any message that asks the
+  maintainer to decide with a short,
+  prominent section titled
   "Decision needed" (or "Decisions
   needed"). Number each question and
   use its recorded ID. Link each record.
