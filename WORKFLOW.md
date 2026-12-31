@@ -58,12 +58,14 @@
   ```
 
 - This comment triggers Dot's review queue
-  where enabled; it does not replace thread
-  replies or assign a reviewer elsewhere. Do
-  not send a separate ready-for-review
-  notification. Notify on sign-off/ready to
-  merge if not already notified, or if input
-  is needed.
+  where enabled and the PR is eligible.
+  Don't send a separate readiness notice
+  for these PRs. Otherwise notify the
+  maintainer if a reviewer is needed.
+  Readiness never replaces thread replies
+  or assigns a reviewer elsewhere. The
+  reviewer owns sign-off notifications;
+  authors notify when input is needed.
 - Only the maintainer merges. When ownership
   transfers, pass on the head, findings and
   watch responsibility. At the stop condition
