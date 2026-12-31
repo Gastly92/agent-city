@@ -1,38 +1,25 @@
 # agent-city
 
-This repository holds the master copies of
-the instructions every agent follows across
-Gastly92's repos. See [README.md](README.md)
-for how other repos use them.
-
-- Follow [REVIEWING.md](REVIEWING.md) for
-  all pull request work here, as in every
-  other repo:
+Follow the master instructions for
+Gastly92's repos:
+- Review:
   @REVIEWING.md
-- Follow [WORKFLOW.md](WORKFLOW.md) when
-  authoring pull requests here, as in
-  every other repo:
+- Authoring:
   @WORKFLOW.md
-- Follow [PREFERENCES.md](PREFERENCES.md)
-  for local time and notifications:
+- Preferences:
   @PREFERENCES.md
-- Follow [CONTINUITY.md](CONTINUITY.md)
-  for decisions and session handoffs:
+- Handoffs:
   @CONTINUITY.md
-- A change to a file here is a change to
-  every repo that copies it. When one
-  merges, copy the file unchanged into each
-  repo that uses it, one pull request per
-  repo. When introducing a new master
-  file, copy every master file and add
-  its AGENTS.md import in the same PR.
-  Never leave a reference to
-  a missing master copy. Preserve the
-  repo-specific guidance.
-- Lines max 45 chars, so the copies pass
-  the line check in the repos that have
-  one. CI's `Line length` job runs
-  `.github/scripts/check-lines.py`, a copy
-  of the one in `Gastly92/ios-template`.
-  Run it before pushing; it reads only
-  files git tracks.
+
+Change the masters here by reviewed PR. After
+merge, copy changed files unchanged to each
+consuming repo, one PR per repo. For a new
+master, copy all masters and add its import
+together. Preserve repo-specific guidance and
+don't leave missing imports.
+
+Keep instructions short: retain durable,
+actionable rules; put implementation details
+at their source. Lines max 45 characters; CI
+uses `.github/scripts/check-lines.py`. Run it
+before pushing.
